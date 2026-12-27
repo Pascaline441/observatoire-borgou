@@ -1,0 +1,9 @@
+html, body { height: 100%; margin: 0; font-family: sans-serif; }
+body { display: flex; flex-direction: column; }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; padding: 8px 12px; }
+h1 { font-size: 1.05rem; margin: 0; color: #17324d; }
+#carte { flex: 1; min-height: 0; }
+.panneau, .legende { background: #fff; color: #222; padding: 8px 10px; border-radius: 6px; box-shadow: 0 1px 5px #999; }
+.panneau { max-width: 210px; }
+.legende { font-size: 12px; line-height: 1.7; }
+.legende i { display: inline-block; width: 14px; height: 14px; margin-right: 6px; vertical-align: middle; }

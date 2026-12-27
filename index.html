@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quels points d’eau fonctionnent dans le Borgou ?</title>
+  <link rel="stylesheet" href="lib/leaflet/leaflet.css">
+  <link rel="stylesheet" href="lib/markercluster/MarkerCluster.css">
+  <link rel="stylesheet" href="lib/markercluster/MarkerCluster.Default.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Quels points d’eau fonctionnent dans le Borgou ?</h1>
+    <label>État
+      <select id="filtre">
+        <option value="">Tous</option>
+        <option>Fonctionnel</option>
+        <option>Fonctionnel, à réparer</option>
+        <option>Non fonctionnel</option>
+        <option>Abandonné</option>
+      </select>
+    </label>
+    <span id="compteur" aria-live="polite">Chargement…</span>
+  </header>
+  <div id="carte"></div>
+  <script src="lib/leaflet/leaflet.js"></script>
+  <script src="lib/markercluster/leaflet.markercluster.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
